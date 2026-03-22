@@ -1,0 +1,98 @@
+{
+	"compiler": {
+		"version": "0.8.31+commit.fd3a2265"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [],
+				"stateMutability": "nonpayable",
+				"type": "constructor"
+			},
+			{
+				"inputs": [],
+				"name": "getLatestPrice",
+				"outputs": [
+					{
+						"internalType": "int256",
+						"name": "",
+						"type": "int256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "getPriceFeedAddress",
+				"outputs": [
+					{
+						"internalType": "address",
+						"name": "",
+						"type": "address"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "address",
+						"name": "_priceFeed",
+						"type": "address"
+					}
+				],
+				"name": "setPriceFeedAddress",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"contracts/RealPrice.sol": "RealPrice"
+		},
+		"evmVersion": "prague",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": true,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"contracts/AggregatorV3Interface.sol": {
+			"keccak256": "0x178ea12b1f0884de10c0e25a97e86aeeaf34ab876b0a7eb8572eaef74b83e9c5",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://323f7e5b07fcec478c492d2ef02acc0f30d8edfea9823496d2910c15ec59e7c3",
+				"dweb:/ipfs/QmWHvAKsHHmCrXdLTLTgjssnawc1pWRvKALueHWYkkmtpX"
+			]
+		},
+		"contracts/RealPrice.sol": {
+			"keccak256": "0x7ad897d2c54a6644cb0240208d96101856a07aa19aa339b6843bc7ae9b1398a4",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://e9306f3890012637fc831bd9470f2744394f26c74b26195ad22232847df348f8",
+				"dweb:/ipfs/QmaijfghmPnCcD1Qm4xGjHxLv3DYUnAV8dogfNKDoGBYFR"
+			]
+		}
+	},
+	"version": 1
+}
